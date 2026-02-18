@@ -1,0 +1,81 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.slider-wrapper {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease-out;
+}
+
+.slide > img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.slide[data-active] {
+  opacity: 1;
+}
+
+
+.slide > h1 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  color: #eeeeee;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  font-size: 5rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider__btn{
+  position: absolute;
+  background: none;
+  border: none;
+  font-size: 4rem;
+  z-index: 2;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #eeeeee;
+  cursor: pointer;
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 0 .5rem;
+  border-radius: 5px;
+}
+
+.slider__btn:hover,
+.slider__btn:focus {
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.slider__btn:focus {
+  outline: none;
+}
+
+.btn__left {
+  left: 1rem;
+}
+.btn__right {
+  right: 1rem;
+}
